@@ -1,14 +1,12 @@
 # Week 1 — Encoding, XOR & Math Basics
 
+> This week focuses on the fundamental concepts needed to start solving cryptography challenges. You will learn how common encodings work, understand XOR-based operations, and build the basic mathematical foundation required for topics such as RSA and Diffie-Hellman.
+
 ## What You'll Learn
 
 - Common data encodings used in cryptography and CTFs.
 - XOR and its common properties and applications.
 - Essential mathematical concepts used throughout cryptography.
-
-## Description
-
-This week focuses on the fundamental concepts needed to start solving cryptography challenges. You will learn how common encodings work, understand XOR-based operations, and build the basic mathematical foundation required for topics such as RSA and Diffie-Hellman.
 
 ---
 

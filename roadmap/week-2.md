@@ -1,5 +1,7 @@
 # Week 2 — Symmetric Cryptography
 
+> This week focuses on symmetric cryptography, with AES as the main focus. You will learn how modern symmetric encryption works, understand common modes of operation, and practice identifying and exploiting common implementation weaknesses in CTF challenges.
+
 ## What You'll Learn
 
 - The fundamentals of symmetric cryptography.
@@ -7,10 +9,6 @@
 - AES and its basic structure.
 - Common AES modes of operation and their weaknesses.
 - Common vulnerabilities and attacks against symmetric encryption.
-
-## Description
-
-This week focuses on symmetric cryptography, with AES as the main focus. You will learn how modern symmetric encryption works, understand common modes of operation, and practice identifying and exploiting common implementation weaknesses in CTF challenges.
 
 ---
 
